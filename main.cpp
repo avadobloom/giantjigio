@@ -23,29 +23,19 @@ void parity_count() {
     (void)odds;
 }
 
-void gcd_triple() {
-    int a = 24, b = 36, c = 60;
-    int g = a;
-    for (int d = g; d >= 1; --d) {
-        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
-    }
-    (void)g;
-}
-
 extern "C" int lunar_maple();
-extern "C" void placid_hollow();
-extern "C" void serene_orbit();
-extern "C" void misty_maple();
-extern "C" void radiant_willow();
+extern "C" void placid_maple();
+extern "C" void silver_delta();
+extern "C" void verdant_harbor();
+extern "C" void lucid_vale();
 
 int main() {
     midpoint_value();
     digit_count();
     parity_count();
-    gcd_triple();
-    placid_hollow();
-    serene_orbit();
-    misty_maple();
-    radiant_willow();
+    placid_maple();
+    silver_delta();
+    verdant_harbor();
+    lucid_vale();
     return lunar_maple();
 }
