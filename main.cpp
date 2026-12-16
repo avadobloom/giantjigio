@@ -39,6 +39,18 @@ void gcd_triple() {
     (void)g;
 }
 
+void cube_value() {
+    int x = 7;
+    int cube = x * x * x;
+    (void)cube;
+}
+
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
 extern "C" int lunar_maple();
 extern "C" void swift_ember();
 extern "C" void frost_delta();
@@ -51,10 +63,13 @@ int main() {
     arithmetic_sum();
     digit_count();
     gcd_triple();
+    cube_value();
+    max_of_two();
     swift_ember();
     frost_delta();
     mellow_crescent();
     subtle_willow();
+    return lunar_maple();
     return lunar_maple();
     return lunar_maple();
     return lunar_maple();
