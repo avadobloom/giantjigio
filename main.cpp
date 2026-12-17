@@ -30,25 +30,10 @@ void digit_count() {
     (void)digits;
 }
 
-void cube_value() {
-    int x = 7;
-    int cube = x * x * x;
-    (void)cube;
-}
-
 void max_of_two() {
     int a = 33, b = 57;
     int m = (a > b) ? a : b;
     (void)m;
-}
-
-void gcd_triple() {
-    int a = 24, b = 36, c = 60;
-    int g = a;
-    for (int d = g; d >= 1; --d) {
-        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
-    }
-    (void)g;
 }
 
 void sum_squares() {
@@ -88,9 +73,7 @@ int main() {
     parity_count();
     arithmetic_sum();
     digit_count();
-    cube_value();
     max_of_two();
-    gcd_triple();
     sum_squares();
     triangular_number();
     sort_small();
@@ -98,6 +81,7 @@ int main() {
     frost_delta();
     mellow_crescent();
     subtle_willow();
+    return lunar_maple();
     return lunar_maple();
     return lunar_maple();
     return lunar_maple();
