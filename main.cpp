@@ -62,15 +62,6 @@ void sort_small() {
     (void)values[0];
 }
 
-void gcd_triple() {
-    int a = 24, b = 36, c = 60;
-    int g = a;
-    for (int d = g; d >= 1; --d) {
-        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
-    }
-    (void)g;
-}
-
 void cube_value() {
     int x = 7;
     int cube = x * x * x;
@@ -92,12 +83,12 @@ int main() {
     sum_squares();
     triangular_number();
     sort_small();
-    gcd_triple();
     cube_value();
     swift_ember();
     frost_delta();
     mellow_crescent();
     subtle_willow();
+    return lunar_maple();
     return lunar_maple();
     return lunar_maple();
     return lunar_maple();
