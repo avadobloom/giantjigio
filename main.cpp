@@ -42,20 +42,6 @@ void sum_squares() {
     (void)acc;
 }
 
-void sort_small() {
-    int values[4] = {9, 3, 7, 1};
-    for (int i = 0; i < 4; ++i) {
-        for (int j = i + 1; j < 4; ++j) {
-            if (values[j] < values[i]) {
-                int t = values[i];
-                values[i] = values[j];
-                values[j] = t;
-            }
-        }
-    }
-    (void)values[0];
-}
-
 extern "C" int lunar_maple();
 extern "C" void swift_ember();
 extern "C" void frost_delta();
@@ -69,11 +55,11 @@ int main() {
     digit_count();
     max_of_two();
     sum_squares();
-    sort_small();
     swift_ember();
     frost_delta();
     mellow_crescent();
     subtle_willow();
+    return lunar_maple();
     return lunar_maple();
     return lunar_maple();
     return lunar_maple();
