@@ -42,12 +42,6 @@ void sum_squares() {
     (void)acc;
 }
 
-void triangular_number() {
-    int n = 12;
-    int tri = n * (n + 1) / 2;
-    (void)tri;
-}
-
 void sort_small() {
     int values[4] = {9, 3, 7, 1};
     for (int i = 0; i < 4; ++i) {
@@ -60,12 +54,6 @@ void sort_small() {
         }
     }
     (void)values[0];
-}
-
-void cube_value() {
-    int x = 7;
-    int cube = x * x * x;
-    (void)cube;
 }
 
 extern "C" int lunar_maple();
@@ -81,13 +69,12 @@ int main() {
     digit_count();
     max_of_two();
     sum_squares();
-    triangular_number();
     sort_small();
-    cube_value();
     swift_ember();
     frost_delta();
     mellow_crescent();
     subtle_willow();
+    return lunar_maple();
     return lunar_maple();
     return lunar_maple();
     return lunar_maple();
