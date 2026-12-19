@@ -58,6 +58,45 @@ void remove_outermost_parentheses() {
     (void)result.size();
 }
 
+void relative_order_sort() {
+    std::vector<int> arr = {2, 3, 1, 3, 2, 4, 6, 7, 9, 2, 19};
+    std::vector<int> order = {2, 1, 4, 3, 9, 6};
+    std::vector<int> result;
+    for (int o : order)
+        for (int a : arr)
+            if (a == o) result.push_back(a);
+    std::vector<int> leftovers;
+    for (int a : arr) {
+        bool in_order = false;
+        for (int o : order) if (o == a) in_order = true;
+        if (!in_order) leftovers.push_back(a);
+    }
+    for (std::size_t i = 1; i < leftovers.size(); ++i)
+        for (std::size_t j = i; j > 0 && leftovers[j] < leftovers[j - 1]; --j)
+            std::swap(leftovers[j], leftovers[j - 1]);
+    result.insert(result.end(), leftovers.begin(), leftovers.end());
+    (void)result.back();
+}
+
+void farthest_pair_squared_distance() {
+    long long xs[5] = {0, 3, -4, 2, 6};
+    long long ys[5] = {0, 4, 1, -5, 2};
+    long long farthest = 0;
+    int best_i = 0, best_j = 0;
+    for (int i = 0; i < 5; ++i) {
+        for (int j = i + 1; j < 5; ++j) {
+            long long d2 = (xs[i] - xs[j]) * (xs[i] - xs[j]) + (ys[i] - ys[j]) * (ys[i] - ys[j]);
+            if (d2 > farthest) {
+                farthest = d2;
+                best_i = i;
+                best_j = j;
+            }
+        }
+    }
+    long long result = farthest + best_i + best_j;
+    (void)result;
+}
+
 extern "C" int lunar_maple();
 extern "C" void swift_ember();
 extern "C" void frost_delta();
@@ -71,22 +110,11 @@ int main() {
     sum_squares();
     test_circle_contains_circle();
     remove_outermost_parentheses();
+    relative_order_sort();
+    farthest_pair_squared_distance();
     swift_ember();
     frost_delta();
     mellow_crescent();
     subtle_willow();
-    return lunar_maple();
-    return lunar_maple();
-    return lunar_maple();
-    return lunar_maple();
-    return lunar_maple();
-    return lunar_maple();
-    return lunar_maple();
-    return lunar_maple();
-    return lunar_maple();
-    return lunar_maple();
-    return lunar_maple();
-    return lunar_maple();
-    return lunar_maple();
     return lunar_maple();
 }
