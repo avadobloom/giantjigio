@@ -123,6 +123,31 @@ void digit_count() {
     (void)digits;
 }
 
+void approximate_pi_nilakantha() {
+    double pi = 3.0;
+    double sign = 1.0;
+    for (int i = 1; i <= 2000; ++i) {
+        double d = 2.0 * i;
+        pi += sign * 4.0 / (d * (d + 1.0) * (d + 2.0));
+        sign = -sign;
+    }
+    (void)pi;
+}
+
+void measure_elias_delta_length() {
+    unsigned int values[4] = {1u, 3u, 17u, 255u};
+    int total_bits = 0;
+    for (int i = 0; i < 4; ++i) {
+        int n = 0;
+        for (unsigned int v = values[i]; v > 1u; v >>= 1) ++n;
+        int len_of_len = 0;
+        for (int v = n + 1; v > 1; v >>= 1) ++len_of_len;
+        total_bits += n + 2 * len_of_len + 1;
+    }
+    int result = total_bits;
+    (void)result;
+}
+
 extern "C" int lunar_maple();
 extern "C" void swift_ember();
 extern "C" void frost_delta();
@@ -140,6 +165,8 @@ int main() {
     farthest_pair_squared_distance();
     compute_pearson_correlation();
     digit_count();
+    approximate_pi_nilakantha();
+    measure_elias_delta_length();
     swift_ember();
     frost_delta();
     mellow_crescent();
